@@ -1,0 +1,18 @@
+.card {
+    position: relative;
+    z-index: -1;
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.cart {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+}
+
+.icon {
+    width: 18px;
+    height: auto;
+}

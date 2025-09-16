@@ -1,0 +1,38 @@
+.templeteTitle {
+  width: 100%;
+  height: auto;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.cardTitle {
+  width: 100%;
+  height: auto;
+  font-size: 22px;
+  color: var(--cardTitle);
+  font-weight: 600;
+}
+
+.cardSubtitle {
+  width: 100%;
+  height: auto;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--cardSubtitle);
+}
+
+.price {
+  width: 100%;
+  height: auto;
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--price);
+}
+
+.buttonDark {
+  width: auto;
+  height: auto;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--cardTitle);
+}

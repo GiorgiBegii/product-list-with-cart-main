@@ -1,0 +1,8 @@
+<div
+  [ngClass]="variant"
+>
+  <app-image *ngIf="icon" [src]="icon" variant="icon"></app-image>
+  <app-text variant="buttonDark">
+    <ng-content></ng-content>
+  </app-text>
+</div>

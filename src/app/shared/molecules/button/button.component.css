@@ -1,0 +1,16 @@
+.addToCart {
+  position: relative;
+  z-index: 2;
+  margin-top: -20px;
+  padding-bottom: 18px;
+  width: 200px;
+  height: 40px;
+  border-radius: 40px;
+  border: 1px solid var(--brown);
+  background-color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
